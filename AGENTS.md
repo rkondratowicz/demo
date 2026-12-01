@@ -7,7 +7,7 @@
 - Planning Poker is a shared-room estimation app: participants vote privately, then the host reveals the votes so the team can agree on an estimate.
 - This repository owns the static frontend, intended for GitHub Pages. The backend is maintained separately. Use the project backlog's epics, stories, and acceptance criteria for product behavior, and the [API contract](docs/api-contract.md) for backend behavior. See the [README](README.md) for onboarding.
 - Build the entire application as a single HTML file containing all HTML, CSS, and JavaScript. Use plain HTML, CSS, and vanilla JavaScript only. Do not introduce frameworks, build systems, bundlers, or preprocessors.
-- There is currently no tracked frontend entry point, automated test suite, or deployment workflow. Once the frontend exists, preview it in a modern browser. For room-flow changes, verify with at least two browser tabs in the same room: join, vote without exposing values, reveal and reset as host, and confirm host handoff on disconnect.
+- The frontend entry point is [index.html](index.html), currently a coming-soon page. See [Deployment](README.md#deployment) for the GitHub Pages setup. Preview changes in a modern browser. For future room-flow changes, verify with at least two browser tabs in the same room: join, vote without exposing values, reveal and reset as host, and confirm host handoff on disconnect.
 
 ## WebSocket integration
 

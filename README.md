@@ -2,6 +2,8 @@
 
 A web application for agile estimation. Team members join a shared room, vote privately on a work item, reveal the votes together and agree on an estimate.
 
+[Visit the live site: Planning Poker (coming soon)](https://rkondratowicz.github.io/demo/)
+
 ## Overview
 
 - **Frontend** — this repository. A static web application, deployed to GitHub Pages.
@@ -21,18 +23,20 @@ Preflight check: Copilot Chat must reply to `Hello`.
 1. Clone the repository.
 2. Open it in VS Code.
 3. Open Copilot Chat and start working with the agent.
+4. Open [index.html](index.html) in a browser to preview the site locally.
 
 ## Project structure
 
 | Path | Contents |
 |---|---|
+| `index.html` | Standalone coming-soon page |
 | `docs/` | Project documentation, including the [API contract](docs/api-contract.md) |
 | `.agents/skills/` | Agent skills |
 | `AGENTS.md` | Instructions for AI agents working in this repository |
 
 ## Deployment
 
-The application is built as a static site and deployed to GitHub Pages.
+GitHub Pages publishes the static site from the root of `main`. No build step is required.
 
 ## How we work
 
