@@ -18,11 +18,16 @@ Prepare and open a pull request for the current branch using the GitHub CLI.
    do not claim checks passed if they were not run or failed.
 4. Ensure the branch is pushed to its remote. If it is not, push the current
    branch without force-pushing or rewriting history.
-5. Write a concise, plain-language title. The description posted on GitHub (the
-   PR body) must sound as if it was written by a pirate, not just start with
-   "Arrr". Use pirate phrasing throughout the prose while keeping technical
-   details and check results accurate. If the repository has a pull request
-   template, preserve its structure and write the filled-in prose in pirate voice.
+5. Write a concise, plain-language title. For the GitHub PR body, go full
+   theatrical pirate: write like a swaggering captain bellowing a ship's log
+   through a gale. Use salty exclamations, pirate turns of phrase, and vivid
+   nautical metaphors throughout every section, including validation. A lone
+   "Arrr" followed by ordinary prose does not count. Keep the actual changes
+   and check outcomes easy to scan, and leave commands, paths, and identifiers
+   exact. If there is a PR template, keep its structure and apply the voice to
+   the filled-in prose. Use the same voice when rewriting an existing PR body.
+   For example: "By thunder, crew! We ran `git diff --check` from bow to stern,
+   and not a single whitespace barnacle turned up."
 6. Create the pull request with `gh pr create`, targeting the identified base
    branch. Use a draft pull request only when requested or when the work is
    explicitly unfinished.
